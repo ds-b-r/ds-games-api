@@ -1,0 +1,16 @@
+name = "ds-games-api"
+main = "worker.js"
+compatibility_date = "2026-11-27"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "ds-games-db"
+database_id = "0905c8e7-ecaf-4e8e-adfb-224a0ef946c8"
+
+[[durable_objects.bindings]]
+name = "ROOMS"
+class_name = "RoomSignal"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["RoomSignal"]
